@@ -11,13 +11,7 @@ Welcome to the DataRepProject2024 Wiki. This wiki serves as a comprehensive guid
 
 1. Getting Started
 
-1. Architecture
-
-1. API Documentation
-
-1. Development Guide
-
-1. Changelog
+1. Preview
 
 
 ***
