@@ -72,12 +72,17 @@ This project is a recipe editor software. It allows user to add, delete, edit an
 
 ## Edit Recipe
 
-![image](https://github.com/user-attachments/assets/8299b2a3-d524-4a32-bd34-5c95d1ea45ff)
+![image](https://github.com/user-attachments/assets/7dea148b-c1fe-4e66-a54b-586749db75a0)
 
 
 ## View All Recipes
 
 ![image](https://github.com/user-attachments/assets/21b9b032-fba9-491c-95ec-e9f84e9954b5)
+
+## View Recipe Details
+
+![image](https://github.com/user-attachments/assets/d335d345-9b70-4c97-8838-8663fa766a15)
+
 
 
 
